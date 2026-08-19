@@ -31,7 +31,7 @@ penuh secara offline.
 
 - Perintah lewat chat atau suara: bikin note, tulis pengeluaran, centang
   checkbox, koreksi baris yang salah, hapus isi tanpa menghapus notenya, sapu
-  banyak note sekaligus ("hapus semua note kecuali @Angga"), link / unlink.
+  banyak note sekaligus ("hapus semua note kecuali @Judul"), link / unlink.
 - Pertanyaan dijawab dari isi note yang sebenarnya — total pengeluaran per kata
   atau per periode, apa yang belum dicentang, note ini nyambung ke apa saja —
   dan pertanyaan tidak pernah menulis apa pun.
@@ -61,25 +61,22 @@ kalimat → aturan (offline) → model → rencana → validasi → tool → not
 - **Teks yang masuk note dicuci dulu** ke karakter yang editor izinkan (huruf,
   angka, `.`, `@`, spasi) — itu sebabnya tanggalnya ditulis `14.08.2026 19.51`.
 
-Alasan di balik keputusan-keputusan itu ada di [DESIGN.md](DESIGN.md), dan
-lapisan asistennya dijelaskan di [ai/](ai/).
-
 ## Format note
 
 Baris pertama file adalah judul, ditulis dengan `@`:
 
 ```markdown
-@Angga
+@Judul Note
 
-Software developer, kerja di @Project Website.
-Ikut @Meeting tiap minggu.
+Isi notenya ditulis biasa. Menyebut @Note Lain bikin garis ke note itu.
 
-[0] beli jelly latte
-[1] booking ruangan
+[0] tugas yang belum selesai
+[1] tugas yang sudah selesai
 ```
 
-Baris `@Angga` itulah identitas notenya, dan itu yang jadi label node di graph.
-Kalau baris itu dihapus, notenya hilang dari graph dan isinya jadi teks biasa.
+Baris `@Judul Note` itulah identitas notenya, dan itu yang jadi label node di
+graph. Kalau baris itu dihapus, notenya hilang dari graph dan isinya jadi teks
+biasa.
 
 ## Install
 
