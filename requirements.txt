@@ -1,0 +1,10 @@
+PySide6>=6.6,<7
+
+# Voice commands (optional): the app runs without these, the "voice" button
+# simply reports "no mic". Whisper runs locally, nothing is sent anywhere.
+faster-whisper>=1.0
+numpy>=1.24
+
+# Reading sentences the rules refuse (optional): needs ANTHROPIC_API_KEY, or a
+# claude.key file next to main.py. Without a key the app stays fully offline.
+anthropic>=0.122

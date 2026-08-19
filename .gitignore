@@ -1,0 +1,17 @@
+voice.log
+claude.key
+mira.json
+__pycache__/
+
+# lokal: catatan, lagu, dan hasil test tidak ikut ke repo
+notes/
+Music/
+tests/
+tests/.vaults/
+actions.log
+.venv/
+
+# catatan kerja internal
+CLAUDE.md
+MIRA_AUDIT.md
+.claude/
